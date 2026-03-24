@@ -15,7 +15,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, classification_report
 
-print("✅ All libraries installed and imported successfully!\n")
+print("All libraries installed and imported successfully!\n")
 
 # ── Load Dataset ──────────────────────────────────────────────────────────────
 df = pd.read_csv("Titanic-Dataset.csv")
@@ -29,7 +29,7 @@ df['Sex'] = df['Sex'].map({'male': 0, 'female': 1})
 df = pd.get_dummies(df, columns=['Embarked'], drop_first=True)
 df.drop(['Name', 'Ticket', 'PassengerId'], axis=1, inplace=True)
 
-print("✅ Preprocessing complete!\n")
+print("Preprocessing complete!\n")
 
 # ── Features & Target ─────────────────────────────────────────────────────────
 X = df.drop('Survived', axis=1)
@@ -74,4 +74,4 @@ plt.ylabel("Survival Rate")
 plt.tight_layout()
 plt.show()
 
-print("\n✅ Done! All outputs displayed successfully.")
+
